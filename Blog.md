@@ -1,4 +1,6 @@
-# 2014/06/04 @ 18:22
+# June
+
+## 2014/06/04 @ 18:22
 _Coalesce_ is a lovely word. Any meaningful project, especially one that begins as a solo effort, tends to be born of chaos. That chaos lingers until the project reaches maturity. This project is no exception.
 
 The codebase is beginning to stabilize, at least for ArchLinux. Debian Wheezy is next up, followed by Jessie, Kali, Alarmist (think [Tails](https://tails.boum.org) for ARM), Fedora, SuSE, and the rest. ArchLinux was the hardest to support, but the technical challenge of supporting a [rolling release](http://en.wikipedia.org/wiki/Rolling_release) distro forced me to make the code modular, flexible, and (fairly) easy to maintain. Functions do what their names suggest they should do. There are only two (three?) global variables in the entire software package.
