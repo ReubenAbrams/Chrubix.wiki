@@ -18,8 +18,9 @@ First
 _cd && wget bit.do/that && sudo bash that_ <Enter>
 
 ### Answer the on-screen questions.
-* Choose the Linux distribution that you like the best. The members of the list will be quite familiar: ArchLinux, Debian, Fedora, SuSE, etc. The only newcomer is Alarmist, which is Debian Wheezy with a few tweaks for the paranoid. 'Alarmist' is an anagram of 'ARM Tails', by the way.
+* Choose the Linux distribution that you like the best. ('Alarmist' is an anagram of 'ARM [Tails](https://tails.boum.org)'...)
 * Choose the type of installation: Temporary or Permanent. The former keeps everything in RAM, whereas the latter uses strong encryption.
 * Specify your passwords (root, disk, etc.).
-
-### Reboot. Press Control-U. Enjoy!
+* Reboot
+* Press Control-U.
+* Enjoy!
