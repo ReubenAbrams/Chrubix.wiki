@@ -6,11 +6,12 @@ If you don't own an ARM-based Chromebook, [buy](http://www.amazon.com/Samsung-XE
 * Say yes by pressing <Enter>.
 * At the next power-on screen, press Control-D. Wait for 5-10 minutes while the laptop enters Developer Mode. 
 
-### Log into ChromeOS. Install Chrubix.
+### Log into ChromeOS.
 * At the power-on screen, press Control-D. At the login window, configure your WiFi connection.
 * At the sign-in window, press Control-Alt-F2 (the second key to the right of the ESC key).
 
-### Type chromeos <Enter> to log in.
+### Install Chrubix.
+* Type _chromeos_ <Enter> to log in.
 * Insert an SD card into the port on the left-hand side of the computer.
 * At the hash ('#') prompt, type
 _cd && wget bit.do/that && sudo bash that_ <Enter>
