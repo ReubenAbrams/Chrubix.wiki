@@ -1,7 +1,8 @@
 # Welcome
-Welcome to the Chrubix website. If you don't own an ARM-based Chromebook, buy one. If you already own one, do this:-
+Welcome to the Chrubix website.
+***
 ## Quick Start
-First
+If you don't own an ARM-based Chromebook, [buy](http://www.amazon.com/Samsung-XE303C12-A01US-Chromebook-Wi-Fi-11-6-Inch/dp/B009LL9VDG) [one](http://www.newegg.com/Product/Product.aspx?Item=34-131-403). If you already own one, do this:-
 ### Enter Developer Mode.
 * Turn your laptop off. Hold the ESC and Refresh keys then press the Power key. The system will reboot and show the Recovery Mode screen.
 * Press Control-D or wait 30 seconds. The system will boot and ask you to confirm that you wish to make the change.
