@@ -3,7 +3,7 @@ If you don't own an ARM-based Chromebook, [buy](http://www.amazon.com/Samsung-XE
 ### Enter Developer Mode.
 * Turn your laptop off. Hold the ESC and Refresh keys then press the Power key. The system will reboot and show the Recovery Mode screen.
 * Press Control-D or wait 30 seconds. The system will boot and ask you to confirm that you wish to make the change.
-* Say yes by pressing <Enter>.
+* Say yes by pressing \<Enter>\.
 * At the next power-on screen, press Control-D. Wait for 5-10 minutes while the laptop enters Developer Mode. 
 
 ### Log into ChromeOS.
