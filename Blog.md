@@ -1,5 +1,8 @@
 # June
 
+## 2014/06/20 @ 15:25
+ArchLinux support is hovering around 95%. Debian is another story. So, if you're interested in trying out Chrubix, please use the ArchLinux option for now.
+
 ## 2014/06/04 @ 18:22
 _Coalesce_ is a lovely word. Any meaningful project, especially one that begins as a solo effort, tends to be born of chaos. That chaos lingers until the project reaches maturity. This project is no exception.
 
