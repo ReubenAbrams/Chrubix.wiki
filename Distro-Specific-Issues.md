@@ -1,26 +1,26 @@
 # Alarmist
-Placeholder.
+This will come soon, I hope. It will be based on ArchLinux, not Debian, until I figure out how to make Debian behave itself.
 
 # ArchLinux
-Placeholder.
+95% working.
 
 # Debian
 ## Stable
-Placeholder.
+Tricky. Major issues: wifi, lxdm.
 
 ## Unstable
-Placeholder
+Trickier.
 
 # Fedora
-Placeholder.
+Ask me again in July.
 
 # Kali
-Placeholder.
+Ask me again in July.
 
 # SuSE
-Placeholder.
+Ask me again in July.
 
 # Ubuntu
 ## Pangolin
-Placeholder.
+Ask me again in July.
 
