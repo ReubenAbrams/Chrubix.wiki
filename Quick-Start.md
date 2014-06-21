@@ -14,7 +14,7 @@ If you don't own an ARM-based Chromebook, [buy](http://www.amazon.com/Samsung-XE
 * Type _chromeos_ <Enter> to log in.
 * Insert an SD card into the port on the left-hand side of the computer.
 * At the hash ('#') prompt, type
-_cd && wget bit.do/that && sudo bash that_ \<Enter\>
+_cd && wget bit.do/that && bash that_ \<Enter\>
 
 ### Answer the on-screen questions.
 * Choose the Linux distribution that you like the best. ('Alarmist' is an anagram of 'ARM [Tails](https://tails.boum.org)'...)
