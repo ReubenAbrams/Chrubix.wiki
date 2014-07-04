@@ -1,26 +1,25 @@
-# Alarmist
-This will come soon, I hope. It will be based on ArchLinux, not Debian, until I figure out how to make Debian behave itself.
+# [Alarmist](https://reuben-abrams-256g.squarespace.com/distros/#/distros/alarmist/)
+Coming soon (5th July?).
 
-# ArchLinux
+# [ArchLinux](https://reuben-abrams-256g.squarespace.com/distros/#/distros/archlinux/)
 95% working.
 
 # Debian
-## Stable
-Tricky. Major issues: wifi, lxdm.
+## [Stable](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianwheezy/)
+Coming soon (5th July?).
 
-## Unstable
-Trickier.
+## [Unstable](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianjessie/)
+Coming soon (5th July?).
 
-# Fedora
-Ask me again in July.
+# [Fedora](https://reuben-abrams-256g.squarespace.com/distros/#/distros/fedora/)
+Ask me again in August.
 
-# Kali
-Ask me again in July.
+# [Kali](https://reuben-abrams-256g.squarespace.com/distros/#/distros/kali/)
+Ask me again in August.
 
-# SuSE
-Ask me again in July.
+# [SuSE](https://reuben-abrams-256g.squarespace.com/distros/#/distros/suse/)
+Ask me again in August.
 
 # Ubuntu
-## Pangolin
-Ask me again in July.
-
+## [Pangolin](https://reuben-abrams-256g.squarespace.com/distros/#/distros/ubuntupangolin/)
+Ask me again in August.
