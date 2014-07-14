@@ -1,15 +1,15 @@
 # [Alarmist](https://reuben-abrams-256g.squarespace.com/distros/#/distros/alarmist/)
-Coming soon (5th July?).
+Bitmask and gpgApplet don't work. Most of the other apps seem to work well.
 
 # [ArchLinux](https://reuben-abrams-256g.squarespace.com/distros/#/distros/archlinux/)
-95% working.
+Bitmask and gpgApplet don't work. Most of the other apps seem to work well.
 
 # Debian
 ## [Stable](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianwheezy/)
-Coming soon (5th July?).
+Bitmask and gpgApplet don't work. Most of the other apps seem to work well.
 
 ## [Unstable](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianjessie/)
-Coming soon (5th July?).
+Bitmask and gpgApplet don't work. Most of the other apps seem to work well.
 
 # [Fedora](https://reuben-abrams-256g.squarespace.com/distros/#/distros/fedora/)
 Ask me again in August.
