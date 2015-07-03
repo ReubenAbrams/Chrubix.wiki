@@ -1,4 +1,9 @@
-# June
+# July 2015
+
+## 2015/07/03 @ 09:30
+Debian Jessie and Wheezy are fully supported. Stretch is a work in progress, thanks to systemd. ArchLinux is proving to be more of a challenge lately, but I remain committed to making it work. I'll get around to Kali, Ubuntu, Fedora, and SuSE soon (end of July?).
+
+# June 2014
 
 ## 2014/06/20 @ 15:25
 ArchLinux support is hovering around 95%. Debian is another story. So, if you're interested in trying out Chrubix, please use the ArchLinux option for now.
