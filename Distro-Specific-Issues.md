@@ -1,15 +1,15 @@
-# [Alarmist](https://reuben-abrams-256g.squarespace.com/distros/#/distros/alarmist/)
-Bitmask and gpgApplet don't work. Most of the other apps seem to work well.
-
 # [ArchLinux](https://reuben-abrams-256g.squarespace.com/distros/#/distros/archlinux/)
-Bitmask and gpgApplet don't work. Most of the other apps seem to work well.
+Build process is broken. ArchLinux has become more challenging. I am working on it.
 
 # Debian
-## [Stable](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianwheezy/)
-Bitmask and gpgApplet don't work. Most of the other apps seem to work well.
+## [Wheezy](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianwheezy/)
+Bitmask and gpgApplet don't work. 
 
-## [Unstable](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianjessie/)
-Bitmask and gpgApplet don't work. Most of the other apps seem to work well.
+## [Jessie](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianjessie/)
+Bitmask and gpgApplet don't work. 
+
+## [Stretch](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianjessie/)
+Bitmask and gpgApplet don't work. WiFi is broken, thanks to systemd.
 
 # [Fedora](https://reuben-abrams-256g.squarespace.com/distros/#/distros/fedora/)
 Ask me again in August.
