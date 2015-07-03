@@ -1,25 +1,23 @@
-# [ArchLinux](https://reuben-abrams-256g.squarespace.com/distros/#/distros/archlinux/)
+# ArchLinux
 Build process is broken. ArchLinux has become more challenging. I am working on it.
 
-# Debian
-## [Wheezy](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianwheezy/)
+# Debian Wheezy
 Bitmask and gpgApplet don't work. 
 
-## [Jessie](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianjessie/)
+# Debian Jessie
 Bitmask and gpgApplet don't work. 
 
-## [Stretch](https://reuben-abrams-256g.squarespace.com/distros/#/distros/debianjessie/)
+# Debian Stretch
 Bitmask and gpgApplet don't work. WiFi is broken, thanks to systemd.
 
-# [Fedora](https://reuben-abrams-256g.squarespace.com/distros/#/distros/fedora/)
+# Fedora
 Ask me again in August.
 
-# [Kali](https://reuben-abrams-256g.squarespace.com/distros/#/distros/kali/)
+# Kali
 Ask me again in August.
 
-# [SuSE](https://reuben-abrams-256g.squarespace.com/distros/#/distros/suse/)
+# SuSe
 Ask me again in August.
 
 # Ubuntu
-## [Pangolin](https://reuben-abrams-256g.squarespace.com/distros/#/distros/ubuntupangolin/)
 Ask me again in August.
